@@ -1,6 +1,6 @@
 # Werkstatt Log
 
-A workshop maintenance demo for an electrical Ausbildung portfolio. Track equipment, inspection dates, faults and repair history in one browser.
+A workshop maintenance demo for tracking electrical and mechanical equipment. Track equipment, inspection dates, faults and repair history in one browser.
 
 ## Run locally
 
